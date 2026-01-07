@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "138268261934",
+    "project_id": "viewie-app",
+    "storage_bucket": "viewie-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:138268261934:android:70771a571f926b1b5be9bf",
+        "android_client_info": {
+          "package_name": "com.example.viewie"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARozL_uTqrZxnQFQPXpJ1EvfULqjQ27rQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
